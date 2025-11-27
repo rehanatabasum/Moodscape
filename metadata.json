@@ -1,0 +1,7 @@
+{
+  "name": "MoodScape",
+  "description": "An AI-powered immersive environment generator that adapts to your emotions.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
